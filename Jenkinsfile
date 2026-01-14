@@ -15,17 +15,13 @@ pipeline {
 
         stage('Install Dependencies') {
             steps {
-                dir('welcome-react') {
-                    bat 'npm install'
-                }
+                bat 'npm install'
             }
         }
 
         stage('Build React App') {
             steps {
-                dir('welcome-react') {
-                    bat 'npm run build'
-                }
+                bat 'npm run build'
             }
         }
     }
