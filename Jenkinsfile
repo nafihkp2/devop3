@@ -9,7 +9,7 @@ pipeline {
         stage('Clone Code') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/nafihkp2/devop1.git'
+                    url: 'https://github.com/nafihkp2/devop3.git'
             }
         }
 
